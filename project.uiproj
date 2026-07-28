@@ -1,0 +1,6 @@
+{
+  "Name": "Transaction counter Bot",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}
